@@ -1,0 +1,16 @@
+{
+  "name": "Domov · Ovládací panel",
+  "short_name": "Domov",
+  "description": "Ovládací panel domácnosti",
+  "start_url": "./?live=1",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#0b1017",
+  "theme_color": "#0b1017",
+  "icons": [
+    { "src": "panel-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "panel-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

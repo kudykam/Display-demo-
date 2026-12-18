@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2220" preserveAspectRatio="xMidYMid meet">
+<rect width="2000" height="2220" fill="#0b1420"/>
+<rect x="110" y="120" width="1780" height="1980" rx="90" fill="#122434" stroke="#3989a4" stroke-width="16"/>
+<rect x="220" y="250" width="1560" height="760" rx="44" fill="#203d50"/>
+<rect x="220" y="1090" width="730" height="880" rx="44" fill="#1b3447"/>
+<rect x="1030" y="1090" width="750" height="880" rx="44" fill="#1b3447"/>
+<text x="1000" y="640" text-anchor="middle" font-size="78" font-family="sans-serif" fill="#a6dced">DEMO ROZVRŽENÍ</text>
+<text x="1000" y="730" text-anchor="middle" font-size="38" font-family="sans-serif" fill="#a6dced">Bez skutečného půdorysu domu</text>
+</svg>
